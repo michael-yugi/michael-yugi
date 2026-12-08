@@ -108,7 +108,7 @@ Java          █████████░░░░░░░░░░░  45%
 </p>
 
 ## Links
-- [live portfolio link]([https://michael-yugi.github.io/iyf-s12-week-01-michaelyugi/](https://michael-yugi.github.io/iyf-s12-week-03-michael-yugi/))
+- [live portfolio link](https://michael-yugi.github.io/iyf-s12-week-03-michael-yugi/)
 - [My Website](https://michael-yugi.github.io)
 - [Markdown Practice](https://github.com/michael-yugi/michael-yugi/blob/main/markdown-practices.md)
 - [week 00 team](https://github.com/HellenWamuciiNjue/iyf-s12-week-00-team-HellenWamuciiNjue)
