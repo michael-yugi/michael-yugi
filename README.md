@@ -100,7 +100,7 @@ Java          █████████░░░░░░░░░░░  45%
   />
 </p>
 
-## 💻 Most Used Languages
+## 💻 Most Used Languages.
 
 <p align="left">
   
