@@ -7,7 +7,7 @@
   />
 </p>
 
-## About Me
+## About Me.
 
 I am a student learning web development and computer programming.
 -  Building projects to improve my coding skills.
