@@ -27,7 +27,7 @@ JavaScript    ██████████░░░░░░░░░░  50%
 
 Java          █████████░░░░░░░░░░░  45%
 
-## What I'm Working On
+## What I'm Working On.
 
 - Building my profile
 - Learning how to use Git and GitHub
