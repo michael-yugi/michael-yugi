@@ -15,7 +15,7 @@ I am a student learning web development and computer programming.
 -  Working towards becoming a professional developer.
 -  Always ready to learn something new.
 
-##  Currently Learning
+##  Currently Learning.
 
 HTML          ████████████████████  90%
 
