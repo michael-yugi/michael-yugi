@@ -47,7 +47,7 @@ Java          █████████░░░░░░░░░░░  45%
 - Create a professional portfolio
 - Contribute to open-source projects
 
-##  My Projects
+##  My Projects.
 
 | Project | Description |
 |---|---|
