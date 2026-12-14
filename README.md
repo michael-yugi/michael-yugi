@@ -33,7 +33,7 @@ Java          █████████░░░░░░░░░░░  45%
 - Learning how to use Git and GitHub
 - Creating websites
 
-## My Goals
+## My Goals.
 
 - Improve my coding skills.
 - Build useful websites.
