@@ -57,7 +57,7 @@ Java          █████████░░░░░░░░░░░  45%
 |  GitHub Projects | Projects created while learning Git and GitHub |
 
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack.
 
 ### Languages & Frameworks
 
